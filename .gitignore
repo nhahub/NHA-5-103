@@ -1,0 +1,28 @@
+# Secrets and local settings
+profiles.yml
+.env
+*.env
+
+# dbt
+target/
+dbt_packages/
+logs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.venv-dbt/
+.venv-project/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Power BI temp files
+*.pbi.tmp
+.pbi/
